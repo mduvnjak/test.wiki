@@ -2,7 +2,9 @@
 <div class="foo``"><table class="columns">
 <thead>
 <tr>
-<th>First Header</th>
+<th style="
+    width: 400px;
+">First Header</th>
 <th>Second Header</th>
 </tr>
 </thead>
