@@ -1,5 +1,6 @@
 
-<div class="foo"><table class="columns">
+<div class="foo 
+bar"><table class="columns">
 <thead>
 <tr>
 <th style="
