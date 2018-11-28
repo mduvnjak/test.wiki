@@ -1,5 +1,5 @@
 
-<div class="foo``"><table class="columns">
+<div class="foo"><table class="columns">
 <thead>
 <tr>
 <th style="
@@ -18,12 +18,3 @@
 </tbody>
 </table>
 </div>
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>This is a title</title>
-  </head>
-  <body>
-    <p>Hello world!</p>
-  </body>
-</html>
